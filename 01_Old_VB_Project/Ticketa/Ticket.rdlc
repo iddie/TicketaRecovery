@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <Body>
+    <Height>5.31865in</Height>
+    <Style />
+  </Body>
+  <Width>3.17147in</Width>
+  <Page>
+    <PageHeader>
+      <Height>5.45474in</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Image Name="imgFidsonLogo">
+          <Source>Embedded</Source>
+          <Value>fidson</Value>
+          <Sizing>FitProportional</Sizing>
+          <Top>0.24976in</Top>
+          <Left>1.12323in</Left>
+          <Height>0.91667in</Height>
+          <Width>0.925in</Width>
+          <ToolTip>Fidson Logo</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </Image>
+        <Textbox Name="txtMealTicket">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>MEAL TICKET</Value>
+                  <Style>
+                    <FontFamily>Arial Black</FontFamily>
+                    <FontSize>14pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Center</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>1.32443in</Top>
+          <Left>0.01093in</Left>
+          <Height>0.30833in</Height>
+          <Width>3.14961in</Width>
+          <ZIndex>1</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptTicketDate">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Date:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>1.87609in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>2</ZIndex>
+          <ToolTip>Ticket Date</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptTicketNo">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Ticket No:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>2.27888in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>3</ZIndex>
+          <ToolTip>Staff Ticket Number</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptStaffID">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Staff ID:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>2.68167in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>4</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptStaffName">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Staff Name:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.08447in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>5</ZIndex>
+          <ToolTip>Staff Name</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptDepartment">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Department:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.48726in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>6</ZIndex>
+          <ToolTip>Staff Department</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="rptTicketValue">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>Ticket Value:</Value>
+                  <Style>
+                    <FontSize>11pt</FontSize>
+                    <FontWeight>Heavy</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.89005in</Top>
+          <Left>0.0998in</Left>
+          <Height>0.25in</Height>
+          <Width>1.01667in</Width>
+          <ZIndex>7</ZIndex>
+          <ToolTip>Ticket Value</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtDate">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>1.87609in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>8</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtTicketNo">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>2.27888in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>9</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtStaffID">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>2.68167in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>10</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtStaffName">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.08447in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>11</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtDept">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.48726in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>12</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="txtTicketValue">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value />
+                  <Style>
+                    <FontFamily>Cambria</FontFamily>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Normal</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style>
+                <TextAlign>Left</TextAlign>
+              </Style>
+            </Paragraph>
+          </Paragraphs>
+          <Top>3.89005in</Top>
+          <Left>1.13416in</Left>
+          <Height>0.25in</Height>
+          <Width>1.90834in</Width>
+          <ZIndex>13</ZIndex>
+          <ToolTip>Staff ID</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <VerticalAlign>Middle</VerticalAlign>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Image Name="imgQR">
+          <Source>External</Source>
+          <Value>=Parameters!ImagePath.Value</Value>
+          <Sizing>FitProportional</Sizing>
+          <Top>4.3345in</Top>
+          <Left>1.05478in</Left>
+          <Height>1.06191in</Height>
+          <Width>1.06191in</Width>
+          <ZIndex>14</ZIndex>
+          <ToolTip>Ticket QR Code</ToolTip>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+          </Style>
+        </Image>
+      </ReportItems>
+      <Style>
+        <Border>
+          <Style>None</Style>
+        </Border>
+      </Style>
+    </PageHeader>
+    <LeftMargin>1in</LeftMargin>
+    <RightMargin>1in</RightMargin>
+    <TopMargin>1in</TopMargin>
+    <BottomMargin>1in</BottomMargin>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+  <ReportParameters>
+    <ReportParameter Name="ImagePath">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parDate">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parTicketNo">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parStaffID">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parStaffName">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parDept">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="parTicketValue">
+      <DataType>String</DataType>
+      <Prompt>ReportParameter1</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <EmbeddedImages>
+    <EmbeddedImage Name="fidson">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0ea4bbd3-2247-4ae4-94d1-775181dfb948</rd:ReportID>
+</Report>

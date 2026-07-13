@@ -1,0 +1,39 @@
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Debug\RdlCompile.compiled
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Debug\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Debug\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.vbprojResolveAssemblyReference.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.frmServerIP.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\RdlCompile.compiled
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Debug\Ticketa.ctl_IPAddress.resources

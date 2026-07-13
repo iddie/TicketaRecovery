@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>Ticketa</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+    <Prefer32Bit>True</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>15.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Ticketa.Ticket.rdlc" />
+    <None Remove="Ticketa.Ticket1.rdlc" />
+    <EmbeddedResource Include="Ticketa.Ticket.rdlc" LogicalName="Ticketa.Ticket.rdlc" />
+    <EmbeddedResource Include="Ticketa.Ticket1.rdlc" LogicalName="Ticketa.Ticket1.rdlc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="DPFPShrNET" />
+    <Reference Include="MySql.Data" />
+    <Reference Include="System.Data" />
+    <Reference Include="DPFPDevNET" />
+    <Reference Include="DPFPEngNET" />
+    <Reference Include="DPFPVerNET" />
+    <Reference Include="System.Speech" />
+    <Reference Include="QRCoder" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+</Project>

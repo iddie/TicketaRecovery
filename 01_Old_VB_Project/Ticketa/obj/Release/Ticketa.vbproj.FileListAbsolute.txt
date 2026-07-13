@@ -1,0 +1,139 @@
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa\bin\Release\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\RdlCompile.compiled
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa\obj\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\bin\Release\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.vbprojResolveAssemblyReference.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa Main\Ticketa\obj\Release\RdlCompile.compiled
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\bin\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmSearch.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.frmServerIP.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.ctl_IPAddress.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\RdlCompile.compiled
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa 2\Ticketa\obj\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.exe.config
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\images\fidson.png
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\images\fidson.jpg
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.exe
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.pdb
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.xml
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\QRCoder.dll
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmLogin.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmMain.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmSearch.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmServerIP.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.ctl_IPAddress.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.Resources.resources
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.Cache
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\RdlCompile.cache
+D:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\RdlCompile.compiled
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmLogin.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmMain.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmSearch.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.frmServerIP.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.ctl_IPAddress.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.Resources.resources
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.Cache
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\RdlCompile.cache
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\RdlCompile.compiled
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.exe.config
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.vbprojResolveAssemblyReference.cache
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\images\fidson.png
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\images\fidson.jpg
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.exe
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.pdb
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\Ticketa.xml
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\bin\Release\QRCoder.dll
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.exe
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.xml
+E:\Codes\VB.Net 2013 Projects\Ticketa Local DB\Ticketa\obj\Release\Ticketa.pdb
+E:\Codes\VB.Net 2013 Projects\Ticketa Latest 2024\Ticketa\bin\Release\Ticketa.exe.config
+E:\Codes\VB.Net 2013 Projects\Ticketa Latest 2024\Ticketa\obj\Release\Ticketa.exe
+E:\Codes\VB.Net 2013 Projects\Ticketa Latest 2024\Ticketa\obj\Release\Ticketa.xml
+E:\Codes\VB.Net 2013 Projects\Ticketa Latest 2024\Ticketa\obj\Release\Ticketa.pdb
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\images\fidson.png
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\images\fidson.jpg
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\Ticketa.exe.config
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\Ticketa.exe
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\Ticketa.pdb
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\Ticketa.xml
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPDevNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPEngNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPGuiNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPShrNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPVerNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\QRCoder.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPCtlXWrapperNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPCtlXTypeLibNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\DPFPShrXTypeLibNET.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\System.Memory.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\System.Threading.Tasks.Extensions.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\System.Numerics.Vectors.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\bin\Release\System.Buffers.dll
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.vbproj.AssemblyReference.cache
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmEnroll.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmLogin.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmMain.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmPrintTicket.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmSearch.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.frmServerIP.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.ctl_IPAddress.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.Resources.resources
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.vbproj.GenerateResource.cache
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.vbproj.CoreCompileInputs.cache
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.vbproj.CopyComplete
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.exe
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.xml
+E:\Codes\VB.Net 2022 Projects\Ticketa\Ticketa\obj\Release\Ticketa.pdb
